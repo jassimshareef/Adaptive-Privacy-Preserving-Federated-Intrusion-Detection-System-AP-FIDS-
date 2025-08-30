@@ -1,0 +1,231 @@
+{
+  "system_info": {
+    "name": "Adaptive Privacy-Preserving Federated Intrusion Detection System (AP-FIDS)",
+    "version": "1.0.0",
+    "timestamp": "2025-08-24 20:39:15",
+    "configuration": {
+      "data_path": "ciciot2022.parquet",
+      "n_clients": 5,
+      "n_rounds": 10,
+      "model_type": "random_forest",
+      "n_features": 30,
+      "test_size": 0.2,
+      "balance_method": "smote",
+      "output_dir": "results",
+      "plot_results": true,
+      "save_models": true
+    }
+  },
+  "data_processing": {
+    "n_features": 30,
+    "balance_method": "smote",
+    "test_size": 0.2
+  },
+  "federated_learning": {
+    "n_clients": 5,
+    "n_rounds": 10,
+    "model_type": "random_forest"
+  },
+  "results": {
+    "training_history": [
+      {
+        "success": true,
+        "n_clients": 5,
+        "global_params": {
+          "feature_importances": [
+            -1.3740388634672327,
+            -1.2576814138495656,
+            1.2572679553305242,
+            -0.5114111971109339,
+            -0.4678866311632281,
+            0.6616466176484417,
+            0.018684797187515256,
+            0.1633122753598899,
+            0.7603517341584471,
+            0.5146076563100263,
+            1.0050575832381259,
+            -1.0847503492464488,
+            -0.43831786085237456,
+            -1.0135841337087632,
+            0.18319359793136292,
+            -0.9612827083659892,
+            -0.1529540734036806,
+            1.8153863085345678,
+            1.05587841937515,
+            -1.2323238477125154,
+            -1.563643775182536,
+            -1.2465057311830359,
+            1.5004122667369186,
+            0.6902932870482268,
+            -0.266997652691109,
+            0.7417716579900647,
+            -0.4692253798176899,
+            -0.940733709652031,
+            0.007360243480725004,
+            -0.6131054079539435
+          ],
+          "model_type": "random_forest",
+          "aggregation_timestamp": 1756064327.7130713
+        },
+        "performance": {
+          "accuracy": 0.9283517058080257,
+          "precision": 0.8783315887938808,
+          "recall": 0.9283517058080257,
+          "f1_score": 0.8939187561558173
+        }
+      },
+      {
+        "success": true,
+        "n_clients": 0,
+        "skipped": true,
+        "round": 2
+      },
+      {
+        "success": true,
+        "n_clients": 0,
+        "skipped": true,
+        "round": 3
+      },
+      {
+        "success": true,
+        "n_clients": 0,
+        "skipped": true,
+        "round": 4
+      },
+      {
+        "success": true,
+        "n_clients": 0,
+        "skipped": true,
+        "round": 5
+      },
+      {
+        "success": true,
+        "n_clients": 5,
+        "global_params": {
+          "feature_importances": [
+            0.173556542912436,
+            0.41982037175922393,
+            0.48581917211269676,
+            -1.3619731122334677,
+            0.6215187211457671,
+            0.018553740046052924,
+            0.6324401471755983,
+            0.1749177093067612,
+            1.5751336750789782,
+            -0.1890936786714127,
+            0.045935147420149675,
+            -1.967522643613435,
+            0.42187600396407526,
+            0.672650328485755,
+            -0.4457162139521173,
+            -0.4156952655127274,
+            -1.5587210872965183,
+            0.09172346592097785,
+            1.6187507477474483,
+            -0.5169111298856122,
+            -2.103356994014412,
+            1.7968047050684324,
+            -0.14270735278734226,
+            -0.5021974329124127,
+            0.9629009687689353,
+            0.21889730386740774,
+            0.2151362483868996,
+            0.9569559412051725,
+            -2.454107431324576,
+            1.4903983512788197
+          ],
+          "model_type": "random_forest",
+          "aggregation_timestamp": 1756064351.6679814
+        },
+        "performance": {
+          "accuracy": 0.9283517058080257,
+          "precision": 0.8783315887938808,
+          "recall": 0.9283517058080257,
+          "f1_score": 0.8939187561558173
+        }
+      },
+      {
+        "success": true,
+        "n_clients": 0,
+        "skipped": true,
+        "round": 7
+      },
+      {
+        "success": true,
+        "n_clients": 0,
+        "skipped": true,
+        "round": 8
+      },
+      {
+        "success": true,
+        "n_clients": 0,
+        "skipped": true,
+        "round": 9
+      },
+      {
+        "success": true,
+        "n_clients": 0,
+        "skipped": true,
+        "round": 10
+      }
+    ],
+    "best_centralized_model": [
+      "RandomForest",
+      0.9247082896166648
+    ],
+    "federated_statistics": {
+      "n_clients": 5,
+      "n_aggregations": 2,
+      "privacy_status": {
+        "current_threat_level": 1,
+        "current_privacy_config": {
+          "dp_epsilon": 1.0,
+          "dp_delta": 1e-05,
+          "encryption_strength": 128,
+          "aggregation_frequency": 5,
+          "noise_scale": 0.1
+        },
+        "performance_metrics": {
+          "avg_accuracy": 0.8939187561558173,
+          "avg_privacy_loss": 0.6931571805599452,
+          "tradeoff_score": 0.20076157559587204,
+          "current_threat_level": 1
+        },
+        "adaptation_statistics": {
+          "total_adaptations": 0,
+          "threat_level_distribution": {},
+          "avg_adaptation_interval": 0.0
+        },
+        "recent_threat_history": []
+      },
+      "performance_history": [
+        {
+          "accuracy": 0.9283517058080257,
+          "precision": 0.8783315887938808,
+          "recall": 0.9283517058080257,
+          "f1_score": 0.8939187561558173
+        },
+        {
+          "accuracy": 0.9283517058080257,
+          "precision": 0.8783315887938808,
+          "recall": 0.9283517058080257,
+          "f1_score": 0.8939187561558173
+        }
+      ],
+      "recent_aggregations": [
+        {
+          "timestamp": 1756064327.7130713,
+          "n_clients": 5,
+          "total_data_size": 229506,
+          "privacy_config": "PrivacyConfig(dp_epsilon=1.0, dp_delta=1e-05, encryption_strength=128, aggregation_frequency=5, noise_scale=0.1)"
+        },
+        {
+          "timestamp": 1756064351.6679814,
+          "n_clients": 5,
+          "total_data_size": 229506,
+          "privacy_config": "PrivacyConfig(dp_epsilon=1.0, dp_delta=1e-05, encryption_strength=128, aggregation_frequency=5, noise_scale=0.1)"
+        }
+      ]
+    }
+  }
+}

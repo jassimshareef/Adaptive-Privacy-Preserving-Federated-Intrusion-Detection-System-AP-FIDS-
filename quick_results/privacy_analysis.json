@@ -1,0 +1,21 @@
+{
+  "current_threat_level": 1,
+  "current_privacy_config": {
+    "dp_epsilon": 1.0,
+    "dp_delta": 1e-05,
+    "encryption_strength": 128,
+    "aggregation_frequency": 5,
+    "noise_scale": 0.1
+  },
+  "performance_metrics": {
+    "avg_accuracy": 0.0,
+    "avg_privacy_loss": 0.0,
+    "tradeoff_score": 0.0
+  },
+  "adaptation_statistics": {
+    "total_adaptations": 0,
+    "threat_level_distribution": {},
+    "avg_adaptation_interval": 0.0
+  },
+  "recent_threat_history": []
+}

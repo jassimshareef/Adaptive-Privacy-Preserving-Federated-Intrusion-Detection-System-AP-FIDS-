@@ -1,0 +1,153 @@
+Table of Contents
+Rational Scope and Objectives:	2
+Novelty & Innovation:	3
+Literature Review:	5
+Cyber Security Body of Knowledge (CYBOK) alignment:	7
+References	11
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rational Scope and Objectives:
+Introduction, Scope, and Objectives of the Proposed IDS
+The exponential expansion of IoT networks in smart homes, healthcare, industrial automation, and critical infrastructure has brought about formidable security challenges. Because of the heterogeneous and distributed characteristics of IoT devices, traditional centralized Intrusion Detection Systems (IDS) are insufficient and seriously compromise privacy. IoT networks tend to be comprised of resource-constrained devices producing enormous volumes of real-time data, and collecting and analyzing the data centrally becomes impractical.
+Thus, a privacy-respecting and adaptive IDS that can effectively protect IoT networks without losing sensitive information is required. The system proposed in this work resolves these issues using Federated Learning (FL) to collectively identify threats without sacrificing data privacy and utilizing dynamic privacy adaptation to minimize the trade-off between security and privacy. The proposed IDS utilizes state-of-the-art machine learning techniques to identify and respond to a broad range of cyber threats. Unlike traditional IDS, which are mostly signature- or anomaly-based, this system incorporates advanced machine learning algorithms that enhance the accuracy of detection and minimize false positives. It is designed to be real-time in operation, with continuous monitoring and instant response capabilities (Abraham & Bindu, 2021).
+Below are the objectives of the proposed IDS:
+Develop an Adaptive Privacy-Preserving IDS for IoT Networks: Design an IDS that specifically targets IoT environments, addressing their unique security challenges.
+Implement Federated Learning for Privacy-Preserving Threat Detection: Utilize FL techniques to allow multiple IoT devices to train a shared model without exposing raw data.
+Integrate Threat-Aware Privacy Controllers (TAPC): Implement dynamic privacy adjustments based on the severity of detected threats.
+Enhance Data Security with Homomorphic Encryption (HHE): Encrypt model updates to prevent interception during transmission.
+Evaluate Privacy-Security Trade-offs (PSTM): Measure the system’s performance by balancing detection accuracy and privacy loss.
+
+Classical privacy-friendly Intrusion Detection Systems (IDS) are generally plagued with an inflexible privacy vs. detection accuracy trade-off. Current methods employ fixed privacy parameters (e.g., fixed noise in Differential Privacy or fixed encryption in Federated Learning), which are not adapted dynamically to the type and extent of cyber threats. This translates into inefficient intrusion detection, with the system over-protecting (lower accuracy) or under-protecting (leaving privacy compromised).
+The Adaptive Privacy-Preserving Federated Intrusion Detection System (AP-FIDS) that has been proposed utilizes a Dynamic Privacy-Utility Trade-off in Federated Learning (DPUT-FL) that can automatically scale privacy settings from real-time network threats. It achieves the perfect balance between protection of privacy and high detection rate, thereby enhancing the IDS as more robust, intelligent, and scalable.
+Novelty & Innovation:
+The evolution of Intrusion Detection Systems (IDS) has been comprehensive; from rudimentary signature-based models to sophisticated, machine learning (ML)-powered frameworks, able to predict and adapt to varying threats. With all this progress, cybersecurity is still under the challenge of massive attacks, especially those complex and technologically supported cyberattacks that try to bypass the old mechanisms of detection. Innovative ways are then needed to be implemented to enhance detection accuracy and ensure adaptability with the fluidity and dynamism, among others, in the ever-evolving network security threat landscape (Meng, 2011 International Conference on Machine Learning and Cybernetics).
+Innovative Techniques and Privacy-Preserving Methods in IDS
+The proposed IDS makes use of cutting-edge machine learning techniques, including deep learning and federated learning, to redefine the traditional IDS frameworks. These innovations enhance predictive capabilities while ensuring privacy, making them crucial for addressing modern cybersecurity challenges.
+The proposed IDS introduces advanced privacy-preserving machine learning methods that set it apart from traditional systems. These include:
+Federated Learning (FL): Allows decentralized model training, ensuring that raw data remains local while only model updates are shared securely. This approach reduces the risk of data breaches and complies with data protection laws.
+Differential Privacy: Adds controlled noise to data or model updates, preserving individual privacy while maintaining overall model performance.
+Homomorphic Encryption and Secure Multiparty Computation (SMPC): Enable data processing and model aggregation in encrypted form, ensuring data confidentiality throughout the learning process.
+Here are the deep learning techniques for enhanced detection.
+Contextual and Behavioural Analysis: Deep neural networks allow the IDS to analyze vast amounts of network data and detect subtle patterns and anomalies, which are signatures of potential threats. This ability is very effective in detecting zero-day exploits and advanced persistent threats (APTs) that bypass systems relying on predefined signatures (Phadke, et al., 2019).
+Automated Feature Engineering: Deep learning can automatically extract features from raw data. It has reduced dependence on human expertise, thus enabling the system to be more adaptive in responding to emerging threats.
+Federated Learning for Privacy-Preserving Collaborative Learning can also be a good choice.
+Decentralized Data Processing: Federated learning allows an IDS to learn from decentralized data sources without transferring sensitive information to a central repository. Such an approach is essential for organizations dealing with confidential information that has to be maintained within privacy regulations.
+Collaborative Learning Across Domains: With FL, the IDS gets access to a wide range of threat data from different networks and geographies. This enhances the robustness and generalizability of the system in countering different attack vectors.
+
+Key Innovation:
+The system presented herein introduces a privacy-adaptive learning paradigm that adaptively adjusts Differential Privacy (DP) noise, encryption strengths, and Federated Learning update protocols according to real-time network threat analysis. Rather than relying on fixed privacy parameters, the system employs a threat-aware privacy controller that:
+• Enhances privacy protection (e.g., increased encryption, additional DP noise) as the system identifies high-risk cyber threats.
+•Lessens privacy constraints (e.g., reduced DP noise, increased aggregation speed) when handling low-risk benign network behaviour, guaranteeing improved detection accuracy.
+• Optimally strikes a balance between model performance and privacy by learning persistently from dynamic attack patterns with Reinforcement Learning (RL) or Meta-Learning approaches. 
+
+The envisaged IDS, which marries adaptability, sophisticated detection powers, and privacy-preserving properties, represents a new benchmark in network security. It provides companies with a sound and future-proof defence against the sophistication of contemporary cyber threats. (Labonnote, et al., 2024).
+Literature Review:
+Advances in Machine Learning and Privacy Preservation in IDS
+The latest breakthroughs in intrusion detection have been primarily because of the recent developments in machine learning (ML) and artificial intelligence (AI). It has shifted from rigid, rule-based systems to more flexible, adaptive ones. These new systems can learn and adjust to evolving attack patterns, which tackles two key challenges: scalability and adaptability—both of which are crucial for keeping up in the fast-moving world of network security. Modern IDSs have been equipped with more advanced ML models, such as SVM, NNs, and Decision Trees. These models are better suited for the detection of complex threats since they can learn nonlinear relationships and patterns in high-dimensional data. For instance, SVMs are highly effective in classification tasks when the dimensionality of the feature space is very high, as is often the case in network traffic analysis.
+Hybrid IDS solutions will integrate different kinds of detection mechanisms to leverage each one's strength. For example, a system can use anomaly detection to signal suspicious activity, while signature detection identifies known threats. Hybrid systems do better as a whole in their overall performance with less false positives and faster detection. According to Smith et al. (2021), hybrid systems vastly outperform others that rely solely on one form of approach.
+Real-time analysis is very important for effective intrusion detection. To meet this need, machine learning models are being optimized to handle streaming data, enabling them to process and analyze information as it comes in. This capability is very important for the immediate detection of threats and quick response, preventing breaches or minimizing their impact.
+Deep learning, which is a subfield of ML, has been highly successful in identifying subtle anomalies that traditional methods may miss. CNNs and RNNs are particularly well-suited for sequential data processing, making them well-suited for the analysis of time-series network traffic. Advanced models like these can identify patterns that indicate complex cyber-attacks, such as APTs, which older detection systems may not be able to detect.
+Since cyber threats are always changing, systems need to learn and adapt continuously. Adaptive IDS update their algorithms using techniques such as reinforcement learning based on environmental feedback. This process of continuous learning helps them keep pace with emerging attack types.
+Despite all these, the challenges include ensuring scalability, handling data quality issues, and model overfitting. ML-based IDS also suffer from the problem of requiring labelled data. Future work is focusing on unsupervised learning models that do not require labelled data and finding ways to make training complex models less resource intensive.
+Traditional IDS primarily utilize the two strategies: signature-based, followed by anomaly-based, detection. Signature-based IDS are good in detecting known threats through pattern matching against databases of pre-existing threat signatures. However, they fail when there are zero-day attacks or completely new threats for which there are no existing signatures. Anomaly-based IDS identifies unexpected behaviours or straying from normal network operations, so they adapt relatively well to new threats. However, this flexibility comes at a cost, as they tend to generate higher false positive rates. These limitations highlight the urgent need for advanced techniques capable of dynamically learning and adapting to evolving cybersecurity challenges. (Aneja, et al., 2024).
+The latest advancements in machine learning (ML) have opened up new avenues for enhancing the capabilities of IDS. It enables systems to learn automatically from data and make predictions, which is very helpful for detecting complex and subtle patterns indicative of cyber threats.
+Deep Learning (DL) Applications
+Convolutional Neural Networks (CNNs): Kim et al. (2016) have recently demonstrated that CNNs, which are a deep neural network, are very effective in network intrusion detection. CNNs are specifically designed to handle grid-like data structures, like images or time-series network traffic data, and can detect complex patterns.
+Recurrent Neural Networks (RNNs): Wressnegger et al. (2017) discuss anomaly detection in time-series data by applying Long Short-Term Memory networks, which are a variation of RNNs. LSTMs have shown good performance in the recognition of dependencies and patterns in continuous network traffic and therefore apply well for intrusion detection in sequential data.
+Ensemble Methods
+Dietterich (2000) emphasized that ensemble methods that combine multiple models of machine learning improve the predictability of the outputs. Techniques like Random Forests and Gradient Boosting Machines combine the outputs from several algorithms in order to decrease false positives and increase the reliability of the IDS overall.
+Feature Selection and Dimensionality Reduction
+Feature Selection: Guyon and Elisseeff's 2003 research, while emphasizing relevance feature selection as important to optimization, indicates the best performance of ML models. Learning speeds up as irrelevant or redundant data is reduced; hence predictive accuracy improves.
+Dimensionality Reduction: These techniques include PCA and LDA, which Jolliffe and Cadima (2016) described as simplifying high-dimensional data without losing any essential information. This streamlines the learning process, making it more efficient.
+Challenges in ML-Based IDS
+Data Requirements: The models require extensive and diverse datasets for effective training. However, the datasets of cybersecurity are mostly imbalanced; that is, there are many more benign instances than malicious ones, which complicates the learning process (Prova, 2024).
+Model Complexity and Adaptability: The task of tuning and selecting appropriate ML models is quite complex, specially when new and evolving threats are being addressed. Adaptation to such threats without manual retraining continues to be a challenge, but techniques such as transfer learning and online learning make promising solutions for it.
+Impact of Federated Learning on IDS
+FL, as considered by McMahan et al. (2017), is a novel approach that revolutionizes the way issues of privacy are dealt with in IDS. In fact, FL differs from traditional centralized learning, as the data sits at its source while only modelled updates are shared. Consequently, data confidentiality is ensured while collaborative learning may be obtained across multiple domains. FL, therefore, is presented as an important tool for improving the robustness as well as the applicability of IDS without sacrificing privacy (Jawhar, et al., 2024).
+Combining innovations like deep learning, ensemble methods, and federated learning in IDS will make them more adaptive, accurate, and privacy aware. Such advancements are expected to transform cybersecurity by ensuring that robust defence mechanisms are designed against sophisticated threats.
+Cyber Security Body of Knowledge (CYBOK) alignment:
+The proposed machine learning-based Intrusion Detection System (IDS) closely aligns with several domains within the Cyber Security Body of Knowledge (CYBOK). CYBOK provides a comprehensive framework outlining essential knowledge areas in cybersecurity, serving as a foundation for developing advanced systems to address contemporary cyber threats. By integrating concepts from these domains, the proposed IDS delivers a robust, scalable, and privacy-preserving solution designed to meet modern security challenges.
+
+1. Data Security and Privacy
+Data security and privacy are paramount in cybersecurity, and the protection of sensitive information from unauthorized access, breaches, and misuse is critical. The proposed IDS incorporates privacy-preserving mechanisms, such as federated learning (FL), to align with this domain. FL ensures that raw data remains decentralized, preventing exposure while enabling collaborative learning across organizations (Kolosnjaji, et al., 2024).
+Enhanced Alignment with Data Security and Privacy:
+
+The proposed IDS aligns with the Data Security and Privacy domain of CYBOK by employing advanced privacy-preserving mechanisms. Federated Learning ensures decentralized data processing, minimizing exposure to breaches and insider threats. Differential Privacy enhances data anonymity, aligning with global regulations such as GDPR and CCPA.
+The system also incorporates Secure Multiparty Computation (SMPC) and Homomorphic Encryption to securely aggregate model updates, ensuring data confidentiality throughout the learning process. These techniques support compliance with data protection laws while enabling collaborative learning across multiple organizations without compromising sensitive information.
+Key Aspects of Alignment:
+•Data Confidentiality: The system will employ advanced cryptographic techniques to ensure confidentiality of model updates in federated learning, thus keeping sensitive data locked away.
+• Privacy Compliance It adheres to the global regulations for data protection, like GDPR, HIPAA, and CCPA. Thus, less legal and reputation damage would occur for any organization.
+• Secure Data Sharing: Unlike conventional IDS, that is based on central datasets, FL allows model training without the exchange of raw data among organizations.
+By incorporating these measures, the IDS fosters trust and confidence in its ability to protect sensitive information.
+
+2. Machine Learning and Artificial Intelligence
+This domain focuses on the application of ML and AI in order to enhance cybersecurity. The proposed IDS will utilize ML in terms of enhancing its detection abilities, because it identifies subtle patterns in network traffic that may indicate malicious activities.
+Key Aspects of Alignment:
+•Real-time anomaly detection is done in the following manner: Advanced algorithms like DNNs, RNNs can detect anomalies in real-time, and thus, it is effective against novel and zero-day threats.
+• Model Optimization: Feature selection, dimensionality reduction, and hyperparameter tuning are techniques applied to refine the system, providing high accuracy in a resource-efficient manner.
+•Adaptive Learning: The IDS contains online learning mechanisms that help update models constantly, hence it can stay effective in countering emerging cyber threats.
+This use of ML and AI not only enhances the technical capabilities of the IDS but also ensures its adaptability to future threats.
+
+3. Network Security
+Network security constitutes one of the basic domains of CYBOK, with intrusion detection at the core. This proposed IDS increases network security by always monitoring network traffic and focusing on activities that indicate potential intrusions.
+Key Aspects of Alignment:
+•Layered Threat Detection: The IDS analyzes multiple layers of the network stack, providing comprehensive protection across protocols, applications, and devices.
+•Real-Time Processing: The process of network traffic in real time gives the alert immediately, in turn allowing speedy response to eventual breaches.
+•Threat Classification: The IDS classifies threats using supervised ML algorithms into categories such as malware, phishing, or DDoS attacks, thereby allowing targeted and effective remediation strategies.
+This alignment ensures the IDS provides a thorough and proactive approach to safeguarding network infrastructures.
+
+4. Risk Management and Governance
+Risk assessment and management are integral components of cybersecurity, as highlighted in CYBOK. The proposed IDS incorporates risk management principles to prioritize threats based on their potential impact, ensuring resources are allocated efficiently.
+Key Aspects of Alignment:
+Risk-Based Alerts: The system categorizes alerts by severity and likelihood, enabling organizations to address critical threats first.
+Compliance Reporting: The IDS generates detailed reports aligned with regulatory frameworks, helping organizations demonstrate compliance with standards.
+Incident Response Integration: Designed to work seamlessly with incident response systems, the IDS streamlines threat mitigation processes, reducing response times.
+By addressing risk management, the IDS empowers organizations to respond effectively to potential security challenges.
+
+5. Human Factors
+Cybersecurity systems must consider human behaviour, as user errors and insider threats are common causes of security breaches. The proposed IDS aligns with this domain by emphasizing usability and reducing alert fatigue.
+Key Aspects of Alignment:
+Intuitive Dashboard: A user-friendly interface provides actionable insights without overwhelming administrators, ensuring efficient threat management.
+Reduced False Positives: By employing advanced ML techniques, the system minimizes false alarms, allowing security teams to focus on real threats.
+Training and Awareness: The system generates data and insights that can be used to train personnel on emerging threats and cybersecurity trends.
+This focus on human factors ensures the IDS is not only effective but also practical for everyday use by security professionals.
+6. Cryptography and Security Protocols
+The proposed IDS aligns with cryptography through its use of secure aggregation techniques in federated learning. These methods ensure that model updates are transmitted securely, preventing attackers from reconstructing sensitive data from intercepted updates.
+Key Aspects of Alignment:
+Secure Aggregation: The IDS uses cryptographic methods to protect model updates during transmission.
+Data Integrity: Cryptography ensures that the transmitted information remains tamper-proof, maintaining the integrity of the learning process.
+This integration of cryptographic techniques strengthens the overall security of the IDS.
+
+Conclusion
+The presented Adaptive Privacy-Preserving Federated Intrusion Detection System (AP-FIDS) presents an innovative Dynamic Privacy-Utility Trade-off in Federated Learning (DPUT-FL), a response to the decades-old IDS privacy-detection trade-off. As opposed to previous privacy-preserving IDS offerings with fixed privacy levels, the system dynamically manages privacy controls—such as Differential Privacy noise, levels of encryption, and sharing frequencies of the models—upon situational-based threats in real time. The Reinforcement Learning-powered Threat-Aware Privacy Controller (TAPC) constantly adjusts these settings to provide maximum security without excess computational overhead (Hofstetter, et al., 2020).
+References
+Abraham, J. A. & Bindu, V. R., 2021. Intrusion Detection and Prevention in Networks Using Machine Learning and Deep Learning Approaches: A Review. 
+Aneja, A., Sharma, S., Thapar, P. & Tiwari, S., 2024. Optimizing Network Intrusion Detection with Hybrid DTRJ Model: A Data Mining Approach. 
+Hofstetter, M. et al., 2020. Applications of AI in cybersecurity. 
+Jawhar, S., Miller, J. & Bitar, Z., 2024. AI-Based Cybersecurity Policies and Procedures. 
+Kolosnjaji, B., Xiao, H., Xu, P. & Zarras, A., 2024. Artificial Intelligence for Cybersecurity: Develop AI approaches to solve cybersecurity problems in your organization. 
+Labonnote, N., Caetano, L., Kind, R. & Time, B., 2024. Empowering Citizens for Climate Adaptation in Norway: Leveraging (AI-Driven) Emerging Technologies. 
+Meng, Y.-X., 2011 International Conference on Machine Learning and Cybernetics. The practice on using machine learning for network anomaly intrusion detection. 
+Phadke, A., Kulkarni, M., Bhawalkar, P. & Bhattad, R., 2019. A Review of Machine Learning Methodologies for Network Intrusion Detection. 
+Prova, N. N. I., 2024. Healthcare Fraud Detection Using Machine Learning. 
+
+

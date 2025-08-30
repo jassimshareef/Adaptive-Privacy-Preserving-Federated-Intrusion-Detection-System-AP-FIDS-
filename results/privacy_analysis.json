@@ -1,0 +1,54 @@
+{
+  "n_clients": 5,
+  "n_aggregations": 2,
+  "privacy_status": {
+    "current_threat_level": 1,
+    "current_privacy_config": {
+      "dp_epsilon": 1.0,
+      "dp_delta": 1e-05,
+      "encryption_strength": 128,
+      "aggregation_frequency": 5,
+      "noise_scale": 0.1
+    },
+    "performance_metrics": {
+      "avg_accuracy": 0.8939187561558173,
+      "avg_privacy_loss": 0.6931571805599452,
+      "tradeoff_score": 0.20076157559587204,
+      "current_threat_level": 1
+    },
+    "adaptation_statistics": {
+      "total_adaptations": 0,
+      "threat_level_distribution": {},
+      "avg_adaptation_interval": 0.0
+    },
+    "recent_threat_history": []
+  },
+  "performance_history": [
+    {
+      "accuracy": 0.9283517058080257,
+      "precision": 0.8783315887938808,
+      "recall": 0.9283517058080257,
+      "f1_score": 0.8939187561558173
+    },
+    {
+      "accuracy": 0.9283517058080257,
+      "precision": 0.8783315887938808,
+      "recall": 0.9283517058080257,
+      "f1_score": 0.8939187561558173
+    }
+  ],
+  "recent_aggregations": [
+    {
+      "timestamp": 1756064327.7130713,
+      "n_clients": 5,
+      "total_data_size": 229506,
+      "privacy_config": "PrivacyConfig(dp_epsilon=1.0, dp_delta=1e-05, encryption_strength=128, aggregation_frequency=5, noise_scale=0.1)"
+    },
+    {
+      "timestamp": 1756064351.6679814,
+      "n_clients": 5,
+      "total_data_size": 229506,
+      "privacy_config": "PrivacyConfig(dp_epsilon=1.0, dp_delta=1e-05, encryption_strength=128, aggregation_frequency=5, noise_scale=0.1)"
+    }
+  ]
+}
